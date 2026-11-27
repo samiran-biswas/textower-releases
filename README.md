@@ -14,6 +14,10 @@
   <a href="https://github.com/samiran-biswas/textower-releases/releases/latest">
     <img src="https://img.shields.io/badge/Download-APK-B8F35A?style=for-the-badge&logo=android&logoColor=0A0E0D&labelColor=1B2A14" alt="Download APK">
   </a>
+  &nbsp;
+  <a href="https://github.com/samiran-biswas/textower-releases/releases/download/v1.1.0/textower-explainer.mp4">
+    <img src="https://img.shields.io/badge/Watch-3--min%20explainer-EAF2EE?style=for-the-badge&logo=youtube&logoColor=0A0E0D&labelColor=1B2A14" alt="Watch the explainer video">
+  </a>
 </p>
 
 <p align="center">
@@ -25,6 +29,8 @@
 </p>
 
 This repository hosts the **Textower Android app downloads**. The source code is private.
+
+▶️ New here? **[Watch the 3-minute explainer video](https://github.com/samiran-biswas/textower-releases/releases/download/v1.1.0/textower-explainer.mp4)**: how Textower works, setup, the app, the API and tips.
 
 ## Install
 
